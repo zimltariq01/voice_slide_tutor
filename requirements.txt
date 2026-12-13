@@ -1,0 +1,12 @@
+streamlit>=1.40      # web UI
+pymupdf>=1.25        # read PDF slides
+python-pptx>=1.0     # read PPTX slides
+ollama>=0.4          # talk to the local Ollama AI model
+faster-whisper>=1.0  # speech-to-text (English + Urdu)
+sounddevice>=0.4     # record your voice from the microphone
+numpy>=1.24
+pytesseract>=0.3.10  # OCR for picture-only slides (needs tesseract-ocr installed)
+pillow>=9.0
+edge-tts>=7.0        # clear natural online voice
+piper-tts>=1.2       # clear offline voice
+pyttsx3>=2.90        # last-resort voice on Windows
