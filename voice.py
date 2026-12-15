@@ -13,7 +13,10 @@ import wave
 from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
-import sounddevice as sd
+try:
+    import sounddevice as sd
+except OSError:
+    sd = None
 from faster_whisper import WhisperModel, decode_audio
 
 import config
