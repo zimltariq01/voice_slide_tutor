@@ -15,7 +15,9 @@ import voice
 
 st.set_page_config(page_title="Voice Slide Tutor", page_icon="🎓", layout="wide")
 os.makedirs(config.DATA_DIR, exist_ok=True)
-
+audio = st.audio_input("Speak your question")
+if audio:
+    data = audio.read()  # WAV bytes, pass to your speech-to-text
 # ---------- Colours and big buttons ----------
 CSS = """
 .block-container {padding-top: 1.5rem;}
