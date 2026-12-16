@@ -5,7 +5,7 @@ when you have a doubt: the teacher stops, listens (English, Urdu, Hindi, Arabic 
 from your slides only, asks "Is it clear?", and carries on from the exact sentence. At the end you
 get a revision sheet. Everything is free and runs on your laptop (the Edge voice needs internet).
 
-**Live Demo:** [https://ds-lab-beige.vercel.app/](https://voiceslidetutor-98ckvrhyfdqpkcvbbgvnsq.streamlit.app/)
+**Live Demo:**  https://voiceslidetutor-98ckvrhyfdqpkcvbbgvnsq.streamlit.app/
 ## Files
 
 | File | What it does |
